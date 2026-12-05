@@ -4,7 +4,7 @@ In programming, an atom of confusion is a small, syntactically correct code snip
 
 ## Example: unsequenced modifications
 
-The source file `unsequenced_modification.c` is an good example of this. A true C expert might note immediately that the code that assigns a value to `y` is undefined. Most programmers, however would hesitate a bit, thinking through the interaction of the postfix increment operator (`x++`) compared to normal addtion, and propably having to do a bit of extra mental parsing because of the three consecutive `+` signs.
+The source file `unsequenced_modification.c` is a good example of this. A true C expert might note immediately that the code that assigns a value to `y` is undefined. Most programmers, however would hesitate a bit, thinking through the interaction of the postfix increment operator (`x++`) compared to normal addition, and probably having to do a bit of extra mental parsing because of the three consecutive `+` signs.
 
 ```c
 #include <stdio.h>
@@ -19,7 +19,7 @@ int main() {
 
 ### Behavior
 
-Code doesn't have to have undefined behavior to be an atom of confusion, but as I mentioned earlier, this codethat for this particular example, the code's behavior is actually undefined. If you compile it with different compilers, you may get different behaviors.
+Code doesn't have to have undefined behavior to be an atom of confusion, but as I mentioned earlier, the behavior of this particular example is actually undefined. If you compile it with different compilers, you may get different behaviors.
 
 #### MSVC behavior
 
