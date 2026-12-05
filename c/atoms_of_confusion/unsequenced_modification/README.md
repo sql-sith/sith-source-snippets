@@ -19,7 +19,7 @@ int main() {
 
 ### Behavior
 
-Code doesn't have to have undefined behavior to be an atom of confusion, but as I mentioned earlier, this codethat for this particular example, the code's behavior is actually undefined. If you compile it with different compilers, you may get different behaviors.
+Code doesn't have to have undefined behavior to be an atom of confusion, but as I mentioned earlier, the behavior of this particular example is actually undefined. If you compile it with different compilers, you may get different behaviors.
 
 #### MSVC behavior
 

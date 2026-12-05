@@ -3,8 +3,7 @@ Domain Name Validation and Public Suffix List (PSL) Analyzer
 
 This script provides domain name validation and analysis using the Public
 Suffix List (PSL). It can validate domain names according to RFC standards
-and extract Top-Level Domain (TLD) and Second-Level Domain (SLD) information.
-
+and extract Top-Level Domain (TLD), Second-Level Domain (SLD), and Network
 Information Center (NIC) information.
 
 Features:
