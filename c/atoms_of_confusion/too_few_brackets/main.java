@@ -1,4 +1,4 @@
-f (a)
+if (a)
     if (b)
         doX();
     else
